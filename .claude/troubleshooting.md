@@ -21,8 +21,8 @@ done
 
 ## AWS credentials
 
-`Error: No valid credential sources found`, or a path to `amver-hub/aws_token` in an error:
-a PSD env var is leaking in. Use the `awsp` alias, or `unset AWS_WEB_IDENTITY_TOKEN_FILE
+`Error: No valid credential sources found`, or a work token file path in an error:
+a work env var is leaking in. Use the `awsp` alias, or `unset AWS_WEB_IDENTITY_TOKEN_FILE
 AWS_ROLE_ARN` then `AWS_PROFILE=personal aws sts get-caller-identity`.
 
 ## OpenTofu

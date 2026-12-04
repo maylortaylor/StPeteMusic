@@ -11,7 +11,7 @@ the roboBOREALIS platform (`roboborealis/roboborealis-platform`, client `clients
 That repo's `docs/INFRASTRUCTURE.md` is the authoritative inventory for the whole AWS account.
 
 AWS account `767350869653`, profile `personal`, region `us-east-1`. Prefix commands with `awsp`
-(an alias that unsets the stray PSD `AWS_ROLE_ARN` / `AWS_WEB_IDENTITY_TOKEN_FILE`).
+(an alias that unsets the stray work `AWS_ROLE_ARN` / `AWS_WEB_IDENTITY_TOKEN_FILE`).
 
 ## What this repo's OpenTofu still manages
 

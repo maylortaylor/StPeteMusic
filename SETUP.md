@@ -26,7 +26,7 @@ Done! Your environment is isolated and protected.
 ### 1. direnv (.envrc)
 Auto-isolates your environment when you cd into this directory.
 
-**Why?** Prevents global env vars from PSD/amver projects from leaking in.
+**Why?** Prevents global env vars from work projects from leaking in.
 
 **Install direnv (one-time):**
 ```bash
@@ -154,10 +154,9 @@ Your environment is isolated by direnv (.envrc).
 - ✅ `AWS_PROFILE` is set to `personal`
 - ✅ `.env` is loaded (contains your secrets)
 - ✅ Problematic global vars are unset:
-  - `AWS_WEB_IDENTITY_TOKEN_FILE` (PSD)
-  - `DATABASE_URL` (PSD)
-  - `KEYCLOAK_ISSUER` (PSD)
-  - `NEXT_PUBLIC_AMVER_*` (PSD)
+  - `AWS_WEB_IDENTITY_TOKEN_FILE` (work)
+  - `DATABASE_URL` (work)
+  - `KEYCLOAK_ISSUER` (work)
 
 **Your .env file:**
 - Contains all your API keys and secrets

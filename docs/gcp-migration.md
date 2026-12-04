@@ -73,14 +73,14 @@ gcloud projects describe stpetemusic-analytics --format="value(parent.id)"
 
 ## Phase 3 — Tofu: import existing projects + create spm-n8n-workflows
 
-> **⚠️ AWS credential conflict:** Your shell has PSD credential env vars that override
-> `AWS_PROFILE=personal`. Run tofu in a clean shell to avoid the `amver-hub/aws_token` error:
+> **⚠️ AWS credential conflict:** Your shell has work credential env vars that override
+> `AWS_PROFILE=personal`. Run tofu in a clean shell to avoid the work token file error:
 >
 > ```bash
-> # Option A — open a fresh Terminal tab (no .zshrc PSD sourcing), then:
+> # Option A — open a fresh Terminal tab (no .zshrc work sourcing), then:
 > export AWS_PROFILE=personal
 >
-> # Option B — unset PSD overrides in the current shell:
+> # Option B — unset work overrides in the current shell:
 > unset AWS_CREDENTIAL_PROCESS AWS_WEB_IDENTITY_TOKEN_FILE AWS_ROLE_ARN
 > export AWS_PROFILE=personal
 > ```

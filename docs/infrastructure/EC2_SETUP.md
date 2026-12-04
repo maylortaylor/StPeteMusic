@@ -49,7 +49,7 @@ EC2 t3.micro — Amazon Linux 2023 (free tier)
 ## Prerequisites
 
 Before starting, make sure you have:
-- [ ] AWS account at https://aws.amazon.com (personal, not PSD)
+- [ ] AWS account at https://aws.amazon.com (personal, not work)
 - [ ] AWS CLI configured: `aws configure --profile personal`
 - [ ] Access to the `stpetemusic.live` zone in Cloudflare (dash.cloudflare.com)
 - [ ] This repo cloned locally
@@ -57,7 +57,7 @@ Before starting, make sure you have:
 Verify your AWS profile is correct:
 ```bash
 aws sts get-caller-identity --profile personal
-# Should show your personal AWS account ID, NOT a PSD account
+# Should show your personal AWS account ID, NOT a work account
 ```
 
 ---
